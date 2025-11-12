@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.plant-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  
+}
+article {
+  border: 2px black solid;
+  text-align: center;
+  padding: 2rem;
+  gap: 1rem;
+  width: 200px;
+  height: 200px;
+  
+}
